@@ -63,3 +63,9 @@
 
 ## bootanimation.zip 制作
 使用 windows 系统的 winrar 文件压缩工具就可以，然后需要注意的是采用  **存储**  模式来进行压缩 zip 格式文件，否则不能使用哦。
+
+在 ubuntu 下可以只用使用 
+
+    zip bootanimation.zip folder1/ desc.txt
+
+这种方式来打 bootanimation.zip 开机动画包即可。
